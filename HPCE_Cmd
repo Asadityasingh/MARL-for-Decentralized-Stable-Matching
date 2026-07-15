@@ -1,0 +1,43 @@
+    1  ls
+    2  lscpu
+    3  lspci | grep -i vga
+    4  hostnamectl
+    5  sudo dmidecode -t memory
+    6  nvidia-smi
+    7  lscpu | grep MHz
+    8  jupyter notebook --no-browser --port=8888
+    9  python3 --version
+   10  python --version
+   11  ls
+   12  PBS
+   13  qstat -q
+   14  ls
+   15  python --version
+   16  python3 --version
+   17  module load
+   18  module
+   19  module avail
+   20  module load anaconda3_2024.10 
+   21  ls
+   22  clear
+   23  python3 --version
+   24  nano hello.py
+   25  ls
+   26  nano job.cmd
+   27  ls
+   28  python3 --version
+   29  nano job.cmd
+   30  qsub job.cmd 
+   31  nano job.cmd
+   32  qsub job.cmd 
+   33  qstat -an
+   34  qstat -a
+   35  ls
+   36  cat output_070426_1001.log 
+   37  history
+   38  nano job.cmd
+   39  clear
+   40  history
+   41. jupyter lab --no-browser --port=8888 --ip=0.0.0.0 ( ssh -L 8888:localhost:8888 ns26z139@aqua.iitm.ac.in)
+   42. rsync -avz . ns26z139@aqua.iitm.ac.in:~/Stable_matching
+   43. pbsnodes -a 2>/dev/null | grep -E "gpus|state|Mom" | head -30
