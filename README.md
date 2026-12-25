@@ -132,7 +132,7 @@ module load gcc13.3.0
 
 ### Sync code from Mac Mini to cluster
 ```bash
-rsync -avz --exclude='venv/' --exclude='wandb/' --exclude='__pycache__/' --exclude='*.pyc' --exclude='.DS_Store' . ns26z139@aqua.iitm.ac.in:~/Stable_matching
+rsync -avz --exclude='venv/' --exclude='wandb/' --exclude='__pycache__/' --exclude='*.pyc' --exclude='.DS_Store' . xxxxxxxx@aqua.iitm.ac.in:~/Stable_matching
 ```
 
 ### Submit all 54 jobs
@@ -161,12 +161,12 @@ rsync -avz --exclude='venv/' --exclude='wandb/' --exclude='__pycache__/' --exclu
 
 ### Check from Mac Mini (single command)
 ```bash
-ssh ns26z139@aqua.iitm.ac.in "cd Stable_matching && qstat -u ns26z139 && echo '---' && ./run.sh progress"
+ssh xxxxxxxx@aqua.iitm.ac.in "cd Stable_matching && qstat -u xxxxxxxx && echo '---' && ./run.sh progress"
 ```
 
 ### Check PBS queue on cluster
 ```bash
-qstat -u ns26z139
+qstat -u xxxxxxxx
 ```
 
 ### Count completed runs
@@ -193,7 +193,7 @@ cat pbs_logs/error_3x3_8agents_SM_sym.log
 
 ### WandB dashboard
 ```
-https://wandb.ai/ns26z139-iit-madras/marl-stable-matching
+https://wandb.ai/xxxxxxxx-iit-madras/marl-stable-matching
 ```
 
 ---
